@@ -1,0 +1,105 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+
+# Compiled Static libraries
+*.a
+*.la
+*.lai
+*.lib
+
+# Executables
+*.exe
+*.app
+traffic-sign-recognition
+traffic-sign-recognition_tests
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+install_manifest.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Debug and temporary files
+debug_output/
+*.log
+*.tmp
+
+# Output files
+*.mp4
+*.avi
+*.mov
+!data/videos/*.mp4
+!data/videos/*.avi
+
+# JSON outputs
+detections.json
+results.json
+*.analysis.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Models and datasets
+models/*.onnx
+models/*.pb
+models/*.pth
+data/images/*.jpg
+data/images/*.png
+data/labels/*.txt
+data/labels/*.xml
+
+# Keep example files
+!data/images/README.md
+!data/labels/README.md
+!data/videos/README.md
+!models/README.md
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+coverage.info
+coverage/
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
